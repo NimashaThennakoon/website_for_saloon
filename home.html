@@ -1,0 +1,172 @@
+<html>
+    <head>
+        <title>Hair studio web site </title>
+        <link rel="stylesheet" href="Home.css">
+        <meta name="viewport" content="width =device-width, initial-scale =1">
+        <script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
+    </head>
+    <body>
+        <section id="banner">
+            <img src="images/logo.png" class="logo">
+            <div class="banner-text">
+                <h1>Beauty Hair Style</h1>
+                <p>Style Your Hair Is Style Your Life</p>
+                <div class="banner-btn">
+                    <a href="Login.html"><span></span>Login</a>
+					 <a href="Appoinment.html"><span></span>Appointments</a>
+                     
+                </div>
+            </div>
+        </section>
+
+        <div id="sideNav">
+            <nav>
+                <ul>
+                    <li><a href="#banner">HOME</a></li>
+                    <li><a href="#feature">FEATURES</a></li>
+                    <li><a href="#service">SERVICES</a></li>
+                    <li><a href="#footer">MEET US</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="menuBtn">
+            <img src="images/menu.png" id="menu">
+        </div>
+
+        <!--Features-->
+
+        <section id="feature">
+        <div class="title-text">
+            <p>FEATURES</p>
+            <h1>Why Choose Us</h1>
+        </div>
+        <div class="feature-box">
+            <div class="features">
+                <h1>Experienced Staff</h1>
+                <div class="feature-desc">
+                    <div class="feature-icon"></div>
+                    <div class="feature-text">
+                        <p> A team of professionals in a beauty or hair salon who have accumulated a substantial amount of expertise and proficiency in their respective roles.</p>
+                    </div>
+                </div>
+                <h1>Pre Booking Online</h1>
+                <div class="feature-desc">
+                    <div class="feature-icon"></div>
+                    <div class="feature-text">
+                        <p>  The convenient option offered by a salon for customers to schedule their appointments in advance through a digital platform, such as a website or a mobile app.</p>
+                    </div>
+                </div>
+                <h1>Affordable Cost</h1>
+                <div class="feature-desc">
+                    <div class="feature-icon"></div>
+                    <div class="feature-text">
+                        <p> Indicates that the salon offers its services at budget-friendly prices, making beauty treatments and grooming accessible to a wide range of customers.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="features-img">
+                <img src="images/Service.jpg">
+        </div>
+    
+    </section>
+        <!--Services-->
+
+        <section id="service">
+            <div class="title-text">
+                <p>SERVICES</p>
+                <h1>We Provide Better</h1>
+            </div>
+            <div class="service-box">
+                <div class="single-service">
+                    <img src="images/Style.jpg">
+                    <div class="overlay"></div>
+                    <div class="service-desc">
+                        <h3>Hair Styling</h3>
+                        <hr>
+                        <p>Transfor Your look effortlessly with our expert stylling, where creativity meets precision for a unuquely tailored and confident apperance.</p>
+                    </div>
+                </div>
+                <div class="single-service">
+                    <img src="images/Treatment.jpg">
+                    <div class="overlay"></div>
+                    <div class="service-desc"> 
+                    <h3>Hair Treatments</h3>
+                        <hr>
+                        <p>Nourish and rejuvenate your hair with our revitalizing Treatments, designed to enhance shine, manageability, and overall hair health.</p>
+                    </div>
+                </div>
+                <div class="single-service">
+                    <img src="images/Colour.jpg">
+                    <div class="overlay"></div>
+                    <div class="service-desc"> 
+                    <h3>Colouring</h3>
+                        <hr>
+                        <p>Illuminate your style with our professional coloring services, tailored to bring vibrancy and dimension to your hair, creating a personalized and stunning look.</p>
+                    </div>
+                </div>
+                <div class="single-service">
+                    <img src="images/Cuting.jpg">
+                    <div class="overlay"></div>
+                    <div class="service-desc"> 
+                    <h3>Hair Cuting</h3>
+                        <hr>
+                        <p>Elvate Your style with our expert hair cutting services, blending precision and creativity for a look that suits you perfectly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!--footer-->
+
+        <section id="footer">
+            <img src="images/Down.png" class="footer-img">
+            <div class="title-text">
+                <p>CONTACT</p>
+                <h1>Visit Shop Today</h1>
+            </div>
+        <div class="footer-row">
+        <div class="footer-left">
+            <h1>Opening Hours</h1>
+            <p>Monday to Friday - 9am to 9pm</p>
+            <p>Saturday to Sunday - 8am to 11pm</p>
+        </div>
+        <div class="footer-right">
+            <h1>Get In Touch</h1>
+            <p> The Beauty Room,Yakalla Road,Kekirawa</p>
+            <p>The Beauty Room@website.com</p>
+            <p>+94 71 5789003</p>
+        </div>
+        </div>
+        </section>
+
+<!--script of code-->
+
+
+ <script>
+            var menuBtn = document.getElementById("menuBtn")
+            var sideNav = document.getElementById("sideNav")
+            var menu = document.getElementById("menu")
+
+            sideNav.style.right = "-250px"
+
+            menuBtn.onclick = function(){
+                if(sideNav.style.right == "-250px"){
+                    sideNav.style.right = "0";
+                    menu.src = "images/close.png";
+                }
+                else{
+                    sideNav.style.right = "-250px";
+                    menu.src = "images/menu.png";
+                }
+            }
+        
+ var scroll = new SmoothScroll('a[href*="#"]', {
+	speed: 1000,
+	speedAsDuration: true
+});
+        </script>
+        
+    </body>
+
+</html>
